@@ -14,7 +14,7 @@
   ],
   timezone: "Europe/Berlin",
   schedule: ["before 6am on monday"],
-  minimumReleaseAge: "3 days",
+  minimumReleaseAge: "7 days",
   internalChecksFilter: "strict",
   separateMajorMinor: true,
   separateMultipleMajor: true,

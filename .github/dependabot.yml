@@ -9,7 +9,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates

@@ -1,7 +1,7 @@
 # Canonical Dependabot configuration (matchory supply chain baseline).
 #
 # Every ecosystem entry follows the same three rules:
-#   - cooldown: a release must be 3 days old before Dependabot proposes it
+#   - cooldown: a release must be 7 days old before Dependabot proposes it
 #     (does not delay security updates)
 #   - minor + patch updates arrive as ONE grouped PR per ecosystem; npm,
 #     composer, pip and bundler split that into production and development
@@ -31,7 +31,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -49,7 +49,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -67,7 +67,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -85,7 +85,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     # Production and development dependencies in separate groups. Only for
     # ecosystems that support `dependency-type`: composer, npm, pip, bundler.
     groups:
@@ -111,7 +111,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       production:
         applies-to: version-updates
@@ -138,7 +138,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -156,7 +156,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -174,7 +174,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -192,7 +192,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       minor-and-patch:
         applies-to: version-updates
@@ -210,7 +210,7 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     cooldown:
-      default-days: 3
+      default-days: 7
     groups:
       production:
         applies-to: version-updates
