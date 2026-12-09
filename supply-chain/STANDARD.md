@@ -8,10 +8,11 @@ The standard every matchory repository follows.
 `.github/dependabot.yml`. The building blocks are in
 [`templates/dependabot.yml`](templates/dependabot.yml). Each entry has:
 
-- `cooldown` with `default-days: 3`. A release must be 3 days old before it
-  is proposed. Security updates are not delayed. No `semver-*-days`:
+- `cooldown` with `default-days: 7`. A release must be 7 days old before it
+  is proposed, long enough for a compromised release to be noticed and
+  pulled first. Security updates are not delayed. No `semver-*-days`:
   Dependabot rejects them for github-actions, docker and docker-compose, and
-  at the same 3 days they add nothing.
+  at the same 7 days they add nothing.
 - a `minor-and-patch` group (`update-types: [minor, patch]`): one PR per
   ecosystem.
 - for npm, composer, pip and bundler, that group is split by
